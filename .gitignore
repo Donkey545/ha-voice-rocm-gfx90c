@@ -1,0 +1,11 @@
+# Built test binaries (never commit GPU test executables)
+hiptest
+gemmcheck
+
+# Downloaded ROCm/TheRock tarballs
+*.tar.gz
+
+# Local build artifacts / logs
+build/
+*.log
+*.o
